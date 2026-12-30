@@ -77,3 +77,5 @@ Fifty real work skills plus one help skill extra, 51 total, in five themed group
 ## License
 
 MIT License, Copyright (c) 2026 Aryanmouli Cherupalli. See LICENSE.txt.
+
+A Claude skill by Aryanmouli Cherupalli.
